@@ -16,6 +16,24 @@
       "message": "Could merge if / when needed?",
       "revId": "24e0e49e55524921f496d0a989a5d0bfe46d84d3",
       "serverId": "35266860-6252-469c-a67d-185064479fc0"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "45bfe87c_ef7d410c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000004
+      },
+      "writtenOn": "2023-10-10T01:15:12Z",
+      "side": 1,
+      "message": "Not needed, devices should switch to use prebuilt vndk libhidl (like axolotl already did)",
+      "parentUuid": "c9ceffd8_0f08b586",
+      "revId": "24e0e49e55524921f496d0a989a5d0bfe46d84d3",
+      "serverId": "35266860-6252-469c-a67d-185064479fc0"
     }
   ]
 }
